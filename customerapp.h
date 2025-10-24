@@ -3,6 +3,7 @@
 
 #include <QMainWindow>
 #include <string>
+#include "customerdata.h"
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -26,11 +27,15 @@ private slots:
 private:
 
     // opens a connection to the database & retrieves your customer info
-    void connectToDb();
-    // updates your customer record in the database
-    void updateDb(QString &lastname, QString &email,
-                  QString &city, QString &state);
 
+    // updates your customer record in the database
+
+
+    //to add a data member of CustomerData class type, I will do this:
+
+    CustomerData data;
+
+    void showCustomer(Customer);
 
 
     Ui::CustomerApp *ui;

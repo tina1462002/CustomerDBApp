@@ -23,6 +23,9 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(CustomerDBApp
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        customer.h customer.cpp
+        customerdata.h
+        customerdata.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET CustomerDBApp APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
